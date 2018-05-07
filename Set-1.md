@@ -8,6 +8,6 @@
 [Question 8](http://codeforces.com/problemset/problem/659/A)<br>
 [Question 9](https://www.hackerrank.com/challenges/summing-the-n-series/problem)<br>
 [Question 10](https://www.hackerrank.com/challenges/best-divisor/problem)<br>
-[Question 11](https://www.hackerrank.com/chlalenges/ncr-table/problem)<br>
+[Question 11](https://www.hackerrank.com/challenges/ncr-table/problem)<br>
 [Question 12](https://www.hackerrank.com/challenges/sherlock-and-pairs/problem)<br>
 [Question 13](https://www.hackerrank.com/contests/projecteuler/challenges/euler001)<br>
