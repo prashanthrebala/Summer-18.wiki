@@ -1,7 +1,7 @@
 [Tutorial](https://www.youtube.com/watch?v=AXjmTQ8LEoI)<br>
 [Question 1](https://www.hackerrank.com/challenges/contacts/problem)<br>
 [Question 2](https://www.hackerrank.com/challenges/no-prefix-set/problem)<br>
-Question 3 - Given an array of 32 bit integers, find the value of the subarray with the largest XOR sum.
+Question 3 - Given an array of integers, find the value of the subarray with the largest XOR sum.
 
 Build a Trie data structure which can perform the following operations:
 <li>Add a string</li>
